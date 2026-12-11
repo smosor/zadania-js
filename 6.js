@@ -1,4 +1,4 @@
-var imie = "Anna";
+var imie = "Janek";
 var nazwisko = "Nowak";
 var wiek = 17;
 console.log("Nazywam się " + imie + " " + nazwisko + " i mam " + wiek + " lat.");
