@@ -1,4 +1,4 @@
-var poprawnyLogin = "jan";
+var poprawnyLogin = "user";
 var poprawneHaslo = "1234";
 
 // Przypadek 1: poprawne dane
@@ -15,8 +15,8 @@ if (isLoggedin) {
 }
 
 // Przypadek 2: zły login
-wpisanyLogin = "anna";
-wpisaneHaslo = "1234";
+wpisanyLogin = "Zbyszek";
+wpisaneHaslo = "998";
 isLoggedin = wpisanyLogin === poprawnyLogin && wpisaneHaslo === poprawneHaslo;
 
 if (isLoggedin) {
