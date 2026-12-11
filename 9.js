@@ -1,4 +1,4 @@
-var ocena = 4;
+var ocena = parseInt(prompt("podaj ocene"));
 var nazwa;
 
 switch (ocena) {
