@@ -1,7 +1,7 @@
-var jajka = 40;
+var jaja = 40;
 var pudelko = 6;
-var reszta = jajka % pudelko;
-var pelne = (jajka - reszta) / pudelko;
+var reszta = jaja % pudelko;
+var pelne = (jaja - reszta) / pudelko;
 
 console.log("Pełnych pudełek: " + pelne);
 console.log("Zostało jajek: " + reszta);
