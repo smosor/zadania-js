@@ -2,7 +2,7 @@ var poprawnyLogin = "user";
 var poprawneHaslo = "1234";
 
 // prawidlowe dane
-var wpisanyLogin = "jan";
+var wpisanyLogin = "user";
 var wpisaneHaslo = "1234";
 var isLoggedin = wpisanyLogin === poprawnyLogin && wpisaneHaslo === poprawneHaslo;
 
